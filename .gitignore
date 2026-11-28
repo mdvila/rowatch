@@ -1,0 +1,25 @@
+# Gradle
+.gradle/
+build/
+app/build/
+
+# Local machine config (SDK path etc.)
+local.properties
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+captures/
+.kotlin/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Signing (never commit keys)
+*.jks
+*.keystore
+keystore.properties
+
+# Local repository backups
+*.bundle

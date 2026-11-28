@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">RoWatch</string>
+
+    <string name="nav_watchlist">Watchlist</string>
+    <string name="nav_search">Search</string>
+    <string name="nav_about">About</string>
+
+    <string name="search_placeholder">Search the catalog</string>
+    <string name="search_initial_hint">Find items to watch: search the Roblox catalog by name.</string>
+    <string name="search_no_results">No items found.</string>
+    <string name="search_error_body">Couldn\'t reach Roblox. Check your connection and try again.</string>
+    <string name="common_retry">Retry</string>
+    <string name="badge_limited" translatable="false">Limited</string>
+    <string name="price_robux" translatable="false">%1$s Robux</string>
+    <string name="price_free">Free</string>
+    <string name="price_off_sale">Off sale</string>
+
+    <string name="common_back">Back</string>
+    <string name="detail_creator">By %1$s</string>
+    <string name="detail_price_label">Price</string>
+    <string name="detail_lowest_resale_label">Lowest reseller price</string>
+    <string name="detail_rap_label">Recent average price</string>
+    <string name="detail_remaining_label">Remaining</string>
+    <string name="detail_sales_label">Sales</string>
+    <string name="detail_open_in_roblox">Open in Roblox</string>
+
+    <string name="watch_add">Watch this item</string>
+    <string name="watch_edit">Edit alerts</string>
+    <string name="watch_remove">Stop watching</string>
+    <string name="watch_config_title">Alert settings</string>
+    <string name="watch_restock_label">Restock or back on sale</string>
+    <string name="watch_price_drop_label">Price drops</string>
+    <string name="watch_threshold_label">At or below this price (optional)</string>
+    <string name="watchlist_never_checked">Not checked yet</string>
+    <string name="watchlist_notifications_off">Notifications are off, so alerts won\'t reach you.</string>
+    <string name="watchlist_notifications_enable">Enable</string>
+    <string name="watchlist_interval_label">Check prices</string>
+    <string name="watchlist_interval_minutes">%1$d min</string>
+    <string name="watchlist_poll_note">Checks run roughly on this schedule. Android may delay them to save battery.</string>
+    <string name="notif_channel_restock">Restock alerts</string>
+    <string name="notif_channel_price">Price alerts</string>
+    <string name="notif_restock_body">Back on sale</string>
+    <string name="notif_price_drop_body">Price dropped to %1$s</string>
+    <string name="notif_resale_low_body">New lowest reseller price: %1$s</string>
+
+    <string name="nav_outfits">Outfits</string>
+    <string name="outfits_lookup_placeholder">Roblox username</string>
+    <string name="outfits_lookup_hint">Look up any player to see what they\'re wearing and what it costs.</string>
+    <string name="outfits_user_not_found">No player found with that username.</string>
+    <string name="outfits_empty">No outfits yet. Look up a player and save their look, or add items from an item page.</string>
+    <string name="outfits_items_count">%1$d items</string>
+    <string name="avatar_wearing_title">%1$s is wearing</string>
+    <string name="avatar_total_cost">Total cost</string>
+    <string name="avatar_unpriced_note">+%1$d without a price</string>
+    <string name="avatar_save_outfit">Save as outfit</string>
+    <string name="avatar_outfit_saved">Saved</string>
+    <string name="outfit_name_label">Outfit name</string>
+    <string name="outfit_delete">Delete outfit</string>
+    <string name="outfit_remove_item">Remove from outfit</string>
+    <string name="outfit_no_items">This outfit is empty.</string>
+    <string name="detail_add_to_outfit">Add to outfit</string>
+    <string name="outfit_new_placeholder">New outfit name</string>
+    <string name="common_add">Add</string>
+    <string name="common_save">Save</string>
+    <string name="common_cancel">Cancel</string>
+
+    <string name="watchlist_empty_title">Nothing watched yet</string>
+    <string name="watchlist_empty_body">Items you watch will appear here. Add limiteds or UGC items and RoWatch will check prices and stock for you.</string>
+
+    <string name="about_version">Version %1$s</string>
+    <string name="about_description">RoWatch is a free companion app for Roblox players: watch catalog items, get restock and price alerts, and plan outfits. No ads, no paywalls, no accounts.</string>
+    <string name="about_disclaimer_title">Unofficial app</string>
+    <string name="about_disclaimer_body">RoWatch is a fan-made app. It is not affiliated with, endorsed by, or sponsored by Roblox Corporation. All item data and images are loaded from Roblox\'s public API.</string>
+    <string name="about_data_note">RoWatch has no server and collects no personal data. Requests go directly from your device to Roblox.</string>
+    <string name="about_donate_title">Support development</string>
+    <string name="about_donate_body">RoWatch is free and always will be. If you want to support it, you can leave a voluntary donation — it unlocks nothing and is never required.</string>
+    <string name="about_donate_button">Donate</string>
+    <string name="about_language_button">Change language</string>
+    <string name="about_battery_title">Alerts arriving late or not at all?</string>
+    <string name="about_battery_body">Some phones aggressively limit background apps. If your alerts are delayed or missing, exempt RoWatch from battery optimization.</string>
+    <string name="about_battery_button">Battery settings</string>
+</resources>

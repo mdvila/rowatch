@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="nav_watchlist">قائمة المتابعة</string>
+    <string name="nav_search">بحث</string>
+    <string name="nav_about">حول</string>
+
+    <string name="search_placeholder">ابحث في الكتالوج</string>
+    <string name="search_initial_hint">اعثر على عناصر لمتابعتها: ابحث في كتالوج Roblox بالاسم.</string>
+    <string name="search_no_results">لم يُعثر على أي عناصر.</string>
+    <string name="search_error_body">تعذر الوصول إلى Roblox. تحقق من اتصالك وحاول مجددًا.</string>
+    <string name="common_retry">إعادة المحاولة</string>
+    <string name="price_free">مجاني</string>
+    <string name="price_off_sale">غير متاح للبيع</string>
+
+    <string name="common_back">رجوع</string>
+    <string name="detail_creator">من %1$s</string>
+    <string name="detail_price_label">السعر</string>
+    <string name="detail_lowest_resale_label">أدنى سعر إعادة بيع</string>
+    <string name="detail_rap_label">متوسط السعر الأخير</string>
+    <string name="detail_remaining_label">المتبقي</string>
+    <string name="detail_sales_label">المبيعات</string>
+    <string name="detail_open_in_roblox">افتح في Roblox</string>
+
+    <string name="watch_add">تابع هذا العنصر</string>
+    <string name="watch_edit">تعديل التنبيهات</string>
+    <string name="watch_remove">إيقاف المتابعة</string>
+    <string name="watch_config_title">إعدادات التنبيهات</string>
+    <string name="watch_restock_label">إعادة التوفر أو العودة للبيع</string>
+    <string name="watch_price_drop_label">انخفاضات الأسعار</string>
+    <string name="watch_threshold_label">عند هذا السعر أو أقل (اختياري)</string>
+    <string name="watchlist_never_checked">لم يُتحقق منه بعد</string>
+    <string name="watchlist_notifications_off">الإشعارات معطّلة، لذا لن تصلك التنبيهات.</string>
+    <string name="watchlist_notifications_enable">تفعيل</string>
+    <string name="watchlist_interval_label">فحص الأسعار</string>
+    <string name="watchlist_interval_minutes">%1$d دقيقة</string>
+    <string name="watchlist_poll_note">تجري الفحوصات وفق هذا الجدول تقريبًا. قد يؤخرها أندرويد لتوفير البطارية.</string>
+    <string name="notif_channel_restock">تنبيهات إعادة التوفر</string>
+    <string name="notif_channel_price">تنبيهات الأسعار</string>
+    <string name="notif_restock_body">عاد إلى البيع</string>
+    <string name="notif_price_drop_body">انخفض السعر إلى %1$s</string>
+    <string name="notif_resale_low_body">أدنى سعر إعادة بيع جديد: %1$s</string>
+
+    <string name="nav_outfits">الأزياء</string>
+    <string name="outfits_lookup_placeholder">اسم مستخدم Roblox</string>
+    <string name="outfits_lookup_hint">ابحث عن أي لاعب لترى ما يرتديه وكم يكلف.</string>
+    <string name="outfits_user_not_found">لم يُعثر على لاعب بهذا الاسم.</string>
+    <string name="outfits_empty">لا توجد أزياء بعد. ابحث عن لاعب واحفظ إطلالته، أو أضف عناصر من صفحة أي عنصر.</string>
+    <string name="outfits_items_count">%1$d عناصر</string>
+    <string name="avatar_wearing_title">%1$s يرتدي</string>
+    <string name="avatar_total_cost">التكلفة الإجمالية</string>
+    <string name="avatar_unpriced_note">+%1$d دون سعر</string>
+    <string name="avatar_save_outfit">حفظ كزي</string>
+    <string name="avatar_outfit_saved">تم الحفظ</string>
+    <string name="outfit_name_label">اسم الزي</string>
+    <string name="outfit_delete">حذف الزي</string>
+    <string name="outfit_remove_item">إزالة من الزي</string>
+    <string name="outfit_no_items">هذا الزي فارغ.</string>
+    <string name="detail_add_to_outfit">أضف إلى زي</string>
+    <string name="outfit_new_placeholder">اسم الزي الجديد</string>
+    <string name="common_add">إضافة</string>
+    <string name="common_save">حفظ</string>
+    <string name="common_cancel">إلغاء</string>
+
+    <string name="watchlist_empty_title">لا تتابع أي عنصر بعد</string>
+    <string name="watchlist_empty_body">ستظهر هنا العناصر التي تتابعها. أضف عناصر محدودة أو عناصر UGC وسيتحقق RoWatch من الأسعار والمخزون نيابةً عنك.</string>
+
+    <string name="about_version">الإصدار %1$s</string>
+    <string name="about_description">RoWatch تطبيق مجاني مرافق للاعبي Roblox: تابع عناصر الكتالوج، واحصل على تنبيهات إعادة التوفر والأسعار، وخطط لأزيائك. بلا إعلانات، وبلا حواجز دفع، وبلا حسابات.</string>
+    <string name="about_disclaimer_title">تطبيق غير رسمي</string>
+    <string name="about_disclaimer_body">RoWatch تطبيق من صنع المعجبين، وليس تابعًا لشركة Roblox Corporation ولا معتمدًا أو مدعومًا منها. تُحمَّل جميع بيانات العناصر وصورها من واجهة Roblox البرمجية العامة.</string>
+    <string name="about_data_note">لا يملك RoWatch خادمًا ولا يجمع أي بيانات شخصية. تُرسل الطلبات مباشرةً من جهازك إلى Roblox.</string>
+    <string name="about_donate_title">ادعم التطوير</string>
+    <string name="about_donate_body">RoWatch مجاني وسيبقى كذلك دائمًا. إن أردت دعمه فيمكنك ترك تبرع طوعي — لا يفتح أي ميزات وليس مطلوبًا أبدًا.</string>
+    <string name="about_donate_button">تبرّع</string>
+    <string name="about_language_button">تغيير اللغة</string>
+    <string name="about_battery_title">هل تصل التنبيهات متأخرة أو لا تصل؟</string>
+    <string name="about_battery_body">بعض الهواتف تقيّد تطبيقات الخلفية بشدة. إن تأخرت تنبيهاتك أو لم تصل، فاستثنِ RoWatch من تحسين البطارية.</string>
+    <string name="about_battery_button">إعدادات البطارية</string>
+</resources>

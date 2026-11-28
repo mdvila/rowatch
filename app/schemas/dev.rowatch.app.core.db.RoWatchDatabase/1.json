@@ -1,0 +1,96 @@
+{
+  "formatVersion": 1,
+  "database": {
+    "version": 1,
+    "identityHash": "c4a6e799e3ed19b439c4affd697d465f",
+    "entities": [
+      {
+        "tableName": "watched_items",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`assetId` INTEGER NOT NULL, `itemType` TEXT NOT NULL, `name` TEXT NOT NULL, `thumbnailUrl` TEXT, `watchRestock` INTEGER NOT NULL, `watchPriceDrop` INTEGER NOT NULL, `priceThreshold` INTEGER, `addedAtMillis` INTEGER NOT NULL, `lastPrice` INTEGER, `lastLowestResalePrice` INTEGER, `lastUnitsAvailable` INTEGER, `lastIsOffSale` INTEGER, `lastCheckedAtMillis` INTEGER, PRIMARY KEY(`assetId`))",
+        "fields": [
+          {
+            "fieldPath": "assetId",
+            "columnName": "assetId",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "itemType",
+            "columnName": "itemType",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "name",
+            "columnName": "name",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "thumbnailUrl",
+            "columnName": "thumbnailUrl",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "watchRestock",
+            "columnName": "watchRestock",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "watchPriceDrop",
+            "columnName": "watchPriceDrop",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "priceThreshold",
+            "columnName": "priceThreshold",
+            "affinity": "INTEGER"
+          },
+          {
+            "fieldPath": "addedAtMillis",
+            "columnName": "addedAtMillis",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "lastPrice",
+            "columnName": "lastPrice",
+            "affinity": "INTEGER"
+          },
+          {
+            "fieldPath": "lastLowestResalePrice",
+            "columnName": "lastLowestResalePrice",
+            "affinity": "INTEGER"
+          },
+          {
+            "fieldPath": "lastUnitsAvailable",
+            "columnName": "lastUnitsAvailable",
+            "affinity": "INTEGER"
+          },
+          {
+            "fieldPath": "lastIsOffSale",
+            "columnName": "lastIsOffSale",
+            "affinity": "INTEGER"
+          },
+          {
+            "fieldPath": "lastCheckedAtMillis",
+            "columnName": "lastCheckedAtMillis",
+            "affinity": "INTEGER"
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": false,
+          "columnNames": [
+            "assetId"
+          ]
+        }
+      }
+    ],
+    "setupQueries": [
+      "CREATE TABLE IF NOT EXISTS room_master_table (id INTEGER PRIMARY KEY,identity_hash TEXT)",
+      "INSERT OR REPLACE INTO room_master_table (id,identity_hash) VALUES(42, 'c4a6e799e3ed19b439c4affd697d465f')"
+    ]
+  }
+}
